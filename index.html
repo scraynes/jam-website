@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jersey Academy of Motoring (JAM)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 pt-20">
+
+  <!-- Header -->
+  <header id="header" class="fixed top-0 w-full z-50 bg-white shadow p-4 transition-all duration-300">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">JAM</h1>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex space-x-4">
+        <a href="#about" class="hover:text-blue-600">About Us</a>
+        <a href="#learning" class="hover:text-blue-600">Learning to Drive</a>
+        <a href="#jersey" class="hover:text-blue-600">Driving in Jersey</a>
+        <a href="#resources" class="hover:text-blue-600">Resources</a>
+        <a href="#booking" class="hover:text-blue-600">Booking</a>
+        <a href="#terms" class="hover:text-blue-600">Terms</a>
+      </nav>
+
+      <!-- Mobile Button -->
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white mt-4 space-y-2 px-4 pb-4">
+      <a href="#about" class="block">About Us</a>
+      <a href="#learning" class="block">Learning to Drive</a>
+      <a href="#jersey" class="block">Driving in Jersey</a>
+      <a href="#resources" class="block">Resources</a>
+      <a href="#booking" class="block">Booking</a>
+      <a href="#terms" class="block">Terms</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-blue-600 text-white py-16 text-center">
+    <h2 class="text-4xl font-bold mb-4">Jersey Academy of Motoring</h2>
+    <p class="text-lg">Professional, modern driver training in Jersey</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-5xl mx-auto py-12 px-4">
+    <h2 class="text-2xl font-bold mb-4">About Us</h2>
+    <p>
+      Jersey Academy of Motoring (JAM) is a modern driving school offering high-quality, consistent training across Jersey. 
+      Our instructors are fully trained to the same standard and use identical vehicles to ensure the best possible learning experience.
+    </p>
+  </section>
+
+  <!-- Learning to Drive -->
+  <section id="learning" class="bg-white py-12 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Learning to Drive</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li>Structured lessons for new drivers</li>
+        <li>Refresher courses for returning drivers</li>
+        <li>Support for nervous or older learners</li>
+        <li>Progress tracking and feedback via our app</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Driving in Jersey -->
+  <section id="jersey" class="max-w-5xl mx-auto py-12 px-4">
+    <h2 class="text-2xl font-bold mb-4">Driving in Jersey</h2>
+    <p>
+      Driving in Jersey presents unique challenges including narrow roads, local driving customs, and specific rules.
+      JAM offers tailored lessons for new residents to help them adapt quickly and drive safely on the island.
+    </p>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="bg-white py-12 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Resources</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li>Theory test preparation materials</li>
+        <li>Driving tips and guides</li>
+        <li>Mock test checklists</li>
+        <li>Advice for parents supporting learners</li>
+        <li>Guidance for new residents driving in Jersey</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="bg-white py-12 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Booking</h2>
+      <p class="mb-4">Lessons are priced at £45 per hour.</p>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-2 border rounded">
+        <input type="email" placeholder="Email" class="w-full p-2 border rounded">
+        <input type="text" placeholder="Preferred Date/Time" class="w-full p-2 border rounded">
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">Request Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Terms -->
+  <section id="terms" class="max-w-5xl mx-auto py-12 px-4">
+    <h2 class="text-2xl font-bold mb-4">Terms & Conditions</h2>
+    <ul class="list-disc pl-6 space-y-2 text-sm">
+      <li>Minimum 24 hours notice required for cancellations</li>
+      <li>Lessons must be paid in advance</li>
+      <li>Instructors are self-employed</li>
+      <li>JAM reserves the right to reschedule lessons if necessary</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4">
+    <p>© 2026 Jersey Academy of Motoring</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const header = document.getElementById('header');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('py-2');
+        header.classList.remove('p-4');
+      } else {
+        header.classList.add('p-4');
+        header.classList.remove('py-2');
+      }
+    });
+  </script>
+
+</body>
+</html>
